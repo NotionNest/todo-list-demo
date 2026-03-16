@@ -1,0 +1,11 @@
+status: active
+current_phase: operator
+current_goal: 基于当前已通过 QA 的 TODO List MVP 准备上线执行，并等待部署平台与仓库信息确认
+current_owner_role: operator
+blockers:
+  - 尚未确认部署平台（Vercel / Netlify）
+  - 尚未确认代码仓库位置或发布权限
+latest_decision: 已进入 operator 阶段，并输出静态站点上线执行方案；待确认平台与仓库信息后执行真实部署
+next_action: owner 确认部署平台、代码仓库和域名策略后，执行实际发布与上线验证
+current_handoff: projects/todo-list/docs/release/current.md
+qa_round: 3

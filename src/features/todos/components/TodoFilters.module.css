@@ -1,0 +1,20 @@
+.group {
+  display: inline-flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.button,
+.active {
+  border-radius: 999px;
+  padding: 8px 14px;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  color: #334155;
+}
+
+.active {
+  background: #e0e7ff;
+  border-color: #818cf8;
+  color: #3730a3;
+}
